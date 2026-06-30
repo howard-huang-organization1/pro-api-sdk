@@ -1,7 +1,7 @@
 {
-	"name": "your-extension-name",
-	"uuid": "",
-	"displayName": "你的扩展名称/Your Extension Name",
+	"name": "hll-extension-silkscreen",
+	"uuid": "e2dbac394fc148988fbac7f1e90704a1",
+	"displayName": "丝印自动调整",
 	"description": "",
 	"version": "1.0.0",
 	"publisher": "",
@@ -61,6 +61,43 @@
 						"id": "About",
 						"title": "About...",
 						"registerFn": "about"
+					}
+				]
+			},
+			{
+				"id": "hllExtension",
+				"title": "hll-extension",
+				"menuItems": [
+					{
+						"id": "silkscreenSubMenu",
+						"title": "位号调整",
+						"menuItems": [
+							{
+								"id": "silkscreenAuto",
+								"title": "自动调整",
+								"registerFn": "silkscreenAutoFull"
+							},
+							{
+								"id": "silkscreenClearance",
+								"title": "1.间距...",
+								"registerFn": "silkscreenSetClearance"
+							},
+							{
+								"id": "silkscreenFontSize",
+								"title": "2.字号...",
+								"registerFn": "silkscreenSetFontSize"
+							},
+							{
+								"id": "silkscreenLineWidth",
+								"title": "3.线宽...",
+								"registerFn": "silkscreenSetLineWidth"
+							},
+							{
+								"id": "silkscreenSettings",
+								"title": "当前设置",
+								"registerFn": "silkscreenShowSettings"
+							}
+						]
 					}
 				]
 			}
